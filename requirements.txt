@@ -1,0 +1,10 @@
+# Requirements for Lesson 9: Vector Databases and Embeddings
+
+# Core
+openai>=1.0.0
+chromadb>=0.4.0
+numpy>=1.24.0
+
+# Optional (for visualization in stretch goals)
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
